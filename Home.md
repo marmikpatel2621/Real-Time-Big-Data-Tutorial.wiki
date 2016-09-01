@@ -1,4 +1,4 @@
-**           Welcome to the Real-Time-Big-Data-Tutorial wiki!**
+**Welcome to the Real-Time-Big-Data-Tutorial wiki!**
 
 Here is the short idea of what each lab assignment contains.
 
