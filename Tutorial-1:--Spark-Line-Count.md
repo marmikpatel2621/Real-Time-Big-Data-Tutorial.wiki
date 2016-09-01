@@ -1,5 +1,3 @@
-##**Tutorial 1 : Spark Line Count**
- 
 ### ***Program for Spark Line Count and Sort***
 
 * **Input:**
