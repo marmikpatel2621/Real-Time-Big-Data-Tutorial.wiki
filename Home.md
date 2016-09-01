@@ -1,4 +1,5 @@
-Welcome to the Real-Time-Big-Data-Tutorial wiki!
+    **Welcome to the Real-Time-Big-Data-Tutorial wiki!**
+
 Here is the short idea of what each lab assignment contains.
 
 **[Tutorial 1: Spark Line Count](https://github.com/marmikpatel2621/Real-Time-Big-Data-Tutorial/wiki/Tutorial-1:--Spark-Line-Count)** 
