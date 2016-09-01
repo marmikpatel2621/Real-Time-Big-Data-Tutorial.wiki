@@ -1,4 +1,4 @@
-                                                 # # # Tutorial 1: Spark Line Count
+                                                # Tutorial 1 : Spark Line Count
 Name: Marmik Patel
 ID  : 
 
