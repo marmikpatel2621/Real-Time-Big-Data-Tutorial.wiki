@@ -13,3 +13,7 @@ This program is for finding the *Term Frequency* of the words for given text fil
 **[Tutorial 3: Video Reconstruction](https://github.com/marmikpatel2621/Real-Time-Big-Data-Tutorial/wiki/Tutorial-3-:-Video-Reconstruction)**
 
 This is java program using openimaj to detect frames, keyframes, matchingareas, metadata for video file.
+
+**[Tutorial 4: Video Processing (SHIFT Features and Face Detection)](https://github.com/marmikpatel2621/Real-Time-Big-Data-Tutorial/wiki/Tutorial-4:-Video-Processing-(-SHIFT-Features-and-Face-Detection))**
+
+This is java programs which extract the features of video by sampling it with image and another program detect face and edge from the video which is captured by webcame or stores in storage.
