@@ -17,3 +17,7 @@ This is java program using openimaj to detect frames, keyframes, matchingareas, 
 **[Tutorial 4: Video Processing (SHIFT Features and Face Detection)](https://github.com/marmikpatel2621/Real-Time-Big-Data-Tutorial/wiki/Tutorial-4:-Video-Processing-(-SHIFT-Features-and-Face-Detection))**
 
 This is java programs which extract the features of video by sampling it with image and another program detect face and edge from the video which is captured by webcame or stores in storage.
+
+[Tutorial 5: Video Feature Extraction & Image Classification](https://github.com/marmikpatel2621/Real-Time-Big-Data-Tutorial/wiki/Tutorial-5:-Video-Feature-Extraction-&-Image-Classification)
+
+This consists of two programs: One is java program using openImaj to extract features and generate feature vector for input video and other is for classification using Decision Tree and Random Forest machine learning algorithm using Apache Spark in scala.
