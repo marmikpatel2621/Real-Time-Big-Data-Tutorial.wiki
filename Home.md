@@ -18,6 +18,10 @@ This is java program using openimaj to detect frames, keyframes, matchingareas, 
 
 This is java programs which extract the features of video by sampling it with image and another program detect face and edge from the video which is captured by webcame or stores in storage.
 
-[Tutorial 5: Video Feature Extraction & Image Classification](https://github.com/marmikpatel2621/Real-Time-Big-Data-Tutorial/wiki/Tutorial-5:-Video-Feature-Extraction-&-Image-Classification)
+**[Tutorial 5: Video Feature Extraction & Image Classification](https://github.com/marmikpatel2621/Real-Time-Big-Data-Tutorial/wiki/Tutorial-5:-Video-Feature-Extraction-&-Image-Classification)**
 
 This consists of two programs: One is java program using openImaj to extract features and generate feature vector for input video and other is for classification using Decision Tree and Random Forest machine learning algorithm using Apache Spark in scala.
+
+**[Tutorial 7 & 8 - Feature Extraction & Count](https://github.com/marmikpatel2621/Real-Time-Big-Data-Tutorial/wiki/Tutorial-7-&-8---Video-Feature-Extraction-&-Feature-Count)**
+
+This program is developed using openImaj, Storm and Kafka. In this program, SHIFT features of video are extracted using openImaj, these extracted features are sent to storm topology using Kafka Pub/Sub system. Storm topology implements the logic to count the SHIFT features in video.
